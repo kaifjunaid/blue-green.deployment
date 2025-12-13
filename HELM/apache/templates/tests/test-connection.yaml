@@ -12,4 +12,5 @@ spec:
       image: busybox 
       command: ['wget']
       args: ['{{ include "apache.fullname" . }}:{{ .Values.service.port }}']
-  restartPolicy: Never
+  restartPolicy: Never 
+ 

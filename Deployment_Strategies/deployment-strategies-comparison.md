@@ -143,11 +143,11 @@ This document provides a comprehensive comparison of the four deployment strateg
 | **LinkedIn** | Canary, Dark Launches | Uses custom traffic control system called "LiX" |
 | **Spotify** | Progressive Delivery (Canary) | Uses custom tooling for gradual rollouts |
  
-Most large tech companies have developed custom deployment platforms that combine elements of multiple strategies, often with sophisticated monitoring, automated verification, and rollback capabilities. The trend is toward progressive delivery approaches (variants of Canary) with automated verification steps.
+Most large tech companies have developed custom deployment platforms that combine elements of multiple strategies, often with sophisticated monitoring, automated verification, and rollback capabilities. The trend is toward progressive delivery approaches (variants of Canary) with automated verification steps. 
 
 ---
 
-## Choosing the Right Strategy
+## Choosing the Right Strategy 
 
 The choice of deployment strategy depends on several factors:
 

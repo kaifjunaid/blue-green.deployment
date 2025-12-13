@@ -3,12 +3,12 @@
 ## In this demo, we will see how to deploy HPA controller. HPA will automatically scale the number of pods based on CPU utilization whereas VPA scales by increasing or decreasing CPU and memory resources within the existing pod containers—thus scaling capacity vertically
 
  
-### Pre-requisites to implement this project: 
+### Pre-requisites to implement this project:  
  
 - Create 1 virtual machine on AWS with 2 CPU, 4GB of RAM (t2.medium)
 - Setup minikube on it Minikube setup.
 - Ensure you have the Metrics Server installed in your Minikube cluster to enable HPA. If not already installed, you can install it using:
-```bash
+```bash 
 minikube addons enable metrics-server
 ```
 - Check minikube cluster status and nodes :

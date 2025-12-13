@@ -10,5 +10,5 @@ subjects:
   apiGroup: rbac.authorization.k8s.io
 roleRef:
   kind: Role 
-  name: apache-manager
+  name: apache-manager 
   apiGroup: rbac.authorization.k8s.io 

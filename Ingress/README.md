@@ -9,10 +9,10 @@
 #
  
 ### What we are going to implement:
-- In this demo, we will create two deployment and services i.e nginx and apache and with the help of ingress, we will route the traffic between the services
+- In this demo, we will create two deployment and services i.e nginx and apache and with the help of ingress, we will route the traffic between the services 
 
 #
-## Steps to implement ingress:
+## Steps to implement ingress: 
 
 <b>1) Create minikube cluster as mentioned in pre-requisites :</b>
 

@@ -11,7 +11,7 @@
 ### What we are going to implement: 
 - In this demo, we will create persistent volumes (PV) and persistent volume claim (PVC) to persist the data of an application so that it can be restored if our application crashes.
 # 
-## Steps to implement ingress:
+## Steps to implement ingress: 
 
 <b>1) Create minikube cluster as mentioned in pre-requisites :</b>
 

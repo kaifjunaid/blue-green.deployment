@@ -15,7 +15,7 @@ Robot Shop is an e-commerce store developed by Instana to learn monitoring techn
 - MongoDB
 - RabbitMQ
 - Redis
-- MySQL
+- MySQL 
 
 Deploying and managing this multi-tier application on Kubernetes will teach you about:
 

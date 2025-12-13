@@ -13,7 +13,7 @@ spec:
   template:
     metadata:
       labels:
-        app: mysql
+        app: mysql 
     spec:
       containers:
       - name: mysql

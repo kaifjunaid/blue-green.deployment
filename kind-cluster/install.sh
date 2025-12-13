@@ -18,11 +18,11 @@ if ! command -v docker &>/dev/null; then
 
   echo "✅ Docker installed and user added to docker group."
 else
-  echo "✅ Docker is already installed."
+  echo "✅ Docker is already installed." 
 fi
 
 # ----------------------------
-# 2. Install Kind (based on architecture)
+# 2. Install Kind (based on architecture) 
 # ----------------------------
 if ! command -v kind &>/dev/null; then
   echo "📦 Installing Kind..."

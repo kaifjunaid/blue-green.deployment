@@ -12,5 +12,5 @@ spec:
       protocol: TCP 
       name: http
       nodePort: {{ .Values.service.ports.nodePort }}
-  selector:
+  selector: 
     {{- include "flask-chart.selectorLabels" . | nindent 4 }}

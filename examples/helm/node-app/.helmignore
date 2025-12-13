@@ -14,7 +14,7 @@
 *.swp
 *.bak
 *.tmp
-*.orig
+*.orig 
 *~
 # Various IDEs
 .project

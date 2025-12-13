@@ -10,7 +10,7 @@ spec:
   capacity: 
     storage: 2Gi
   accessModes:
-    - ReadWriteOnce
+    - ReadWriteOnce 
   hostPath:
     path: "/home/ubuntu/projects/mysql/volume"
 ---

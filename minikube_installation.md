@@ -39,7 +39,7 @@ sudo apt install -y curl wget apt-transport-https
 Minikube can run a Kubernetes cluster either in a VM or locally via Docker. This guide demonstrates the Docker method. 
 
 ```bash
-sudo apt install -y docker.io
+sudo apt install -y docker.io s
 ``` 
 <kbd>![image](https://github.com/paragpallavsingh/kubernetes-kickstarter/assets/40052830/d261f75b-a22f-4510-b3a3-14e1cecaf3e1)</kbd>
 

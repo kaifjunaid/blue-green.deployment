@@ -13,6 +13,6 @@ spec:
       labels:
         app: nginx-app
     spec:
-      containers:
+      containers: 
         - name: nginx-container
           image: nginx:latest

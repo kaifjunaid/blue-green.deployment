@@ -33,7 +33,7 @@ successfully installed docker on windows.
 
 ## Step 2: Minikube Installation
 
-Now open poweshell and run below 2 commands.
+Now open poweshell and run below 2 commands. 
 ```bash
 New-Item -Path 'c:\' -Name 'minikube' -ItemType Directory -Force
 Invoke-WebRequest -OutFile 'c:\minikube\minikube.exe' -Uri 'https://github.com/kubernetes/minikube/releases/latest/download/minikube-windows-amd64.exe' -UseBasicParsing
@@ -85,7 +85,7 @@ minikube stop
 ```
 If you wish to delete the Minikube cluster entirely, you can do so with:
 ```bash
-minikube delete 
+minikube delete  
 ```
 
 That's it! You've successfully installed Minikube on Windows, and you can now start deploying Kubernetes applications for development and testing.  

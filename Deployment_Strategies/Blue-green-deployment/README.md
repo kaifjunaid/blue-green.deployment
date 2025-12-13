@@ -68,7 +68,7 @@
 - Run this command to get all resources created in `blue-green-ns` namespace.
 
     ```bash 
-    kubectl get all -n blue-green-ns
+    kubectl get all -n blue-green-ns 
     ```
 
 - Forward the `online-shop-blue-deployment-service` svc Port with Nodeport

@@ -9,7 +9,7 @@
 - A DaemonSet controller monitors for new and deleted nodes, and adds or removes pods as needed.
 
 ### What it's used for
-- Logging collection 
+- Logging collection  
 - Kube-proxy
 - Weave-net
 - Node monitoring 

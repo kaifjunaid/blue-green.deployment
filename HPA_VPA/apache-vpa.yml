@@ -7,7 +7,7 @@ spec:
   targetRef:
     apiVersion: apps/v1
     kind: Deployment
-    name: apache-deployment 
-  updatePolicy:
+    name: apache-deployment  
+  updatePolicy: 
     updateMode: "Auto" # Options: "Off", "Initial", "Auto"
 

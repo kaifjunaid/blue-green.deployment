@@ -5,5 +5,6 @@ metadata:
   namespace: mysql
   labels:
     app: todo
-data:
+data: 
   MYSQL_DB: "todo-db" 
+ 

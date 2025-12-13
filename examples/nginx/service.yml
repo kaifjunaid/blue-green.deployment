@@ -9,5 +9,5 @@ spec:
   ports:
     - protocol: TCP
       port: 80       # Port in the service
-      targetPort: 80 # Port in the pod  
+      targetPort: 80 # Port in the pod   
   type: NodePort

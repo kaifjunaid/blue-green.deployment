@@ -18,11 +18,11 @@ sleep 2
 echo "Installing Calico network plugin..."
 kubectl apply -f https://raw.githubusercontent.com/projectcalico/calico/v3.26.0/manifests/calico.yaml
 
-# 4. Generate Join Command
+# 4. Generate Join Command 
 echo "Generating join command for worker nodes..."
 kubeadm token create --print-join-command
 sleep 2
 
-echo "Kubernetes Master Node setup complete."
+echo "Kubernetes Master Node setup complete." 
 
 

@@ -10,7 +10,7 @@
 
 ---
 
-### Implementation of Taints and Tolerations:
+### Implementation of Taints and Tolerations: 
 #
 - Taint a node
 ```bash
