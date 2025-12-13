@@ -9,7 +9,7 @@ spec:
     matchLabels:
       app: nginx-app
   template:
-    metadata:
+    metadata: 
       labels:
         app: nginx-app
     spec:

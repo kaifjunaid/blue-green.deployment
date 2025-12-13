@@ -2,7 +2,7 @@
 
 1. **Explain the deployment pattern you'd use to deploy MySQL on Kubernetes while ensuring data persistence and high availability.**
 
-   Answer: To deploy MySQL on Kubernetes with data persistence and high availability, I'd use a combination of StatefulSets and PersistentVolumeClaims (PVCs). StatefulSets provide unique network identities for each pod, and PVCs ensure data is retained even if pods are restarted or rescheduled.
+   Answer: To deploy MySQL on Kubernetes with data persistence and high availability, I'd use a combination of StatefulSets and PersistentVolumeClaims (PVCs). StatefulSets provide unique network identities for each pod, and PVCs ensure data is retained even if pods are restarted or rescheduled.  
 
 2. **Describe the role of a Kubernetes StatefulSet when deploying MySQL.**
 

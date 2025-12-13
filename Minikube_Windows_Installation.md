@@ -75,19 +75,19 @@ kubectl get nodes
 output: 
 NAME       STATUS   ROLES           AGE     VERSION
 minikube   Ready    control-plane   3m54s   v1.30.0
-```
-This shows your single node cluster in up and running.
+``` 
+This shows your single node cluster in up and running. 
 
 ## Step 6: Don't Forget to Stop & Delete Minikube.
 When you are done, you can stop the Minikube cluster with:
 ```bash
-minikube stop
+minikube stop 
 ```
 If you wish to delete the Minikube cluster entirely, you can do so with:
 ```bash
-minikube delete
+minikube delete 
 ```
 
-That's it! You've successfully installed Minikube on Windows, and you can now start deploying Kubernetes applications for development and testing.
+That's it! You've successfully installed Minikube on Windows, and you can now start deploying Kubernetes applications for development and testing.  
 
     

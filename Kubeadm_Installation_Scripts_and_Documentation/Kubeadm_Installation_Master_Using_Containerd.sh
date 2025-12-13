@@ -9,12 +9,12 @@ sleep 2
 
 # 2. Set Up Local kubeconfig
 echo "Setting up local kubeconfig..."
-mkdir -p "$HOME/.kube"
+mkdir -p "$HOME/.kube"  
 sudo cp -i /etc/kubernetes/admin.conf "$HOME/.kube/config"
 sudo chown "$(id -u):$(id -g)" "$HOME/.kube/config"
 sleep 2
 
-# 3. Install a Network Plugin (Calico)
+# 3. Install a Network Plugin (Calico) 
 echo "Installing Calico network plugin..."
 kubectl apply -f https://raw.githubusercontent.com/projectcalico/calico/v3.26.0/manifests/calico.yaml
 

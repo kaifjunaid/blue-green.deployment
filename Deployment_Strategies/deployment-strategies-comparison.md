@@ -142,7 +142,7 @@ This document provides a comprehensive comparison of the four deployment strateg
 | **Etsy** | Continuous Deployment, Dark Launches | Feature flags with incremental exposure |
 | **LinkedIn** | Canary, Dark Launches | Uses custom traffic control system called "LiX" |
 | **Spotify** | Progressive Delivery (Canary) | Uses custom tooling for gradual rollouts |
-
+ 
 Most large tech companies have developed custom deployment platforms that combine elements of multiple strategies, often with sophisticated monitoring, automated verification, and rollback capabilities. The trend is toward progressive delivery approaches (variants of Canary) with automated verification steps.
 
 ---

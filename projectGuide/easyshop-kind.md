@@ -7,8 +7,8 @@ This guide will help you set up a Kind (Kubernetes in Docker) cluster for the Ea
 > ### Windows
 > 1. Install Docker Desktop for Windows
 >    ```powershell
->    winget install Docker.DockerDesktop
->    ```
+>    winget install Docker.DockerDesktop 
+>    ``` 
 > 2. Install Kind
 >    ```powershell
 >    curl.exe -Lo kind-windows-amd64.exe https://kind.sigs.k8s.io/dl/v0.20.0/kind-windows-amd64

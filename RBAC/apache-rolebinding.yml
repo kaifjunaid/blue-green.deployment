@@ -9,6 +9,6 @@ subjects:
   name: apache-user # This should be replaced with the actual user name
   apiGroup: rbac.authorization.k8s.io
 roleRef:
-  kind: Role
+  kind: Role 
   name: apache-manager
-  apiGroup: rbac.authorization.k8s.io
+  apiGroup: rbac.authorization.k8s.io 

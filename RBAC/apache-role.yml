@@ -7,4 +7,4 @@ metadata:
 rules:
 - apiGroups: ["", "apps", "extensions"]
   resources: ["deployments", "services", "pods"]
-  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]  

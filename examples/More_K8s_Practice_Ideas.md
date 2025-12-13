@@ -6,11 +6,11 @@ There are many real world apps that you can deploy on Kubernetes to learn and pr
 
 Robot Shop is an e-commerce store developed by Instana to learn monitoring techniques on Kubernetes. It consists of several microservices implemented in different technologies:
 
-- Angular (frontend)
+- Angular (frontend)  
 - Nginx (reverse proxy)
 - Node.js (Express) 
 - Java (Spark Java)
-- Python (Flask)
+- Python (Flask) 
 - Golang
 - MongoDB
 - RabbitMQ

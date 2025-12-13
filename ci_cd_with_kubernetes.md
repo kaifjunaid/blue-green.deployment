@@ -1,8 +1,8 @@
 # CI/CD with Kubernetes
 
 This guide explains the basic workflow of how Kubernetes can be integrated with the CI/CD pipelines for deployment of an application in a simplified way.
-
-## What is CI?
+ 
+## What is CI?  
 
 CI stands for Continuous Integration. In CI, when people work on a project together, code changes are integrated into a shared repository on a regular basis. This is typically done multiple times a day.  Then, automated tests run to check if everything is okay with the new code. This helps catch problems early in the development cycle. If these tests say "Everything is ok!" then the code is allowed to move to the next steps in the pipeline.
 There are a lot of tools that help in achieving CI/CD, like Jenkins, AWS CodePipeline, etc. 

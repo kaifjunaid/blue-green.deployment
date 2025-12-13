@@ -6,9 +6,9 @@ metadata:
     env: dev
 spec:
   storageClassName: standard
-  capacity:
+  capacity: 
     storage: 1Gi
   accessModes:
     - ReadWriteOnce
   hostPath:
-    path: "/home/ubuntu/data"
+    path: "/home/ubuntu/data" 

@@ -5,12 +5,12 @@ This guide provides step-by-step instructions for deploying the Online Shop appl
 ## Prerequisites
 
 - Docker installed
-- kubectl installed
+- kubectl installed 
 - Helm installed
-- Kind installed
+- Kind installed 
 - An EC2 instance or any cloud VM (optional for production deployment)
 
-## Table of Contents
+## Table of Contents 
 
 1. [Setting Up the Kubernetes Cluster](#1-setting-up-the-kubernetes-cluster)
 2. [Building and Loading the Docker Image](#2-building-and-loading-the-docker-image)

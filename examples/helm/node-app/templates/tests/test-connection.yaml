@@ -6,7 +6,7 @@ metadata:
     {{- include "flask-chart.labels" . | nindent 4 }}
   annotations:
     "helm.sh/hook": test
-spec:
+spec: 
   containers:
     - name: wget
       image: busybox

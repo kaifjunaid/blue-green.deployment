@@ -8,10 +8,10 @@
 - Create 1 virtual machine on AWS with 2 CPU, 4GB of RAM (t2.medium)
 - Setup minikube on it Minikube setup
 - Check minikube cluster status and nodes :
-```bash
-minikube status
+```bash 
+minikube status 
 kubectl get nodes
-```
+``` 
 #
 ### What we are going to implement:
 - In this demo, we will create a deployment and services for Apache and with the help of RBAC, we will manage the access.

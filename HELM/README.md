@@ -5,7 +5,7 @@
 ### Prerequisites
 - Kubernetes cluster running (local, cloud, or KIND).
 - kubectl installed and configured.
-- Helm 3 installed. Install Helm with:
+- Helm 3 installed. Install Helm with: 
 ```bash
 
 curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3

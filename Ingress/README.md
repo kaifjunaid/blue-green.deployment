@@ -7,7 +7,7 @@
 - Setup minikube on it <a href="https://github.com/LondheShubham153/kubestarter/blob/main/minikube_installation.md">Minikube setup</a>.
 
 #
-
+ 
 ### What we are going to implement:
 - In this demo, we will create two deployment and services i.e nginx and apache and with the help of ingress, we will route the traffic between the services
 

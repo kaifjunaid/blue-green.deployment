@@ -67,7 +67,7 @@
 
 - Run this command to get all resources created in `blue-green-ns` namespace.
 
-    ```bash
+    ```bash 
     kubectl get all -n blue-green-ns
     ```
 

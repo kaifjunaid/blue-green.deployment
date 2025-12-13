@@ -86,10 +86,10 @@ kubectl -n kubernetes-dashboard create token admin-user
 Copy the token for use in the Dashboard login.
 
 Access the Dashboard
-Start the Dashboard using kubectl proxy:
+Start the Dashboard using kubectl proxy:   
 
 ```bash
-
+ 
 kubectl proxy
 ```
 Open the Dashboard in your browser:

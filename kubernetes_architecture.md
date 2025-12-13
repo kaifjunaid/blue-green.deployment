@@ -4,8 +4,8 @@ This document explains the key components that make up the architecture of a Kub
 
 ## Table of Contents
 
-- [Control Plane (Master Node Components)](#control-plane-master-node-components)
-- [Worker Node Components](#worker-node-components)
+- [Control Plane (Master Node Components)] (#control-plane-master-node-components)
+- [Worker Node Components](#worker-node-components)  
 - [Other Components](#other-components)
 
 ---

@@ -3,12 +3,12 @@ kind:  DaemonSet
 metadata:
   name: nginx-daemonset
   labels:
-    tier: frontend
+    tier: frontend 
 spec:
   template:
     metadata:
       labels:
-        tier: frontend
+        tier: frontend 
       name: nginx
     spec:
       containers:

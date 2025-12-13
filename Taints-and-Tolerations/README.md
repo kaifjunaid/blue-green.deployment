@@ -4,9 +4,9 @@
 - Taints and tolerations are a mechanism in Kubernetes that allows you to control which pods can be scheduled on specific nodes. 
 - They work together to ensure pods are not placed on inappropriate nodes.
 
-### How it works ?
+### How it works ? 
 - By default, pods cannot be scheduled on tainted nodes unless they have a special permission called toleration.
-- A pod will only be allocated to a node when a toleration on the pod corresponds with the taint of the node.
+- A pod will only be allocated to a node when a toleration on the pod corresponds with the taint of the node. 
 
 ---
 

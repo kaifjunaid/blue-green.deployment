@@ -4,13 +4,13 @@
 
 ### Pre-requisites to implement this project:
 -  Create 1 virtual machine on AWS with 2 CPU, 4GB of RAM (t2.medium)
-- Setup minikube on it <a href="https://github.com/LondheShubham153/kubestarter/blob/main/minikube_installation.md">Minikube setup</a>.
+- Setup minikube on it <a href="https://github.com/LondheShubham153/kubestarter/blob/main/minikube_installation.md">Minikube setup</a>. 
 
 #
 
-### What we are going to implement:
+### What we are going to implement: 
 - In this demo, we will create persistent volumes (PV) and persistent volume claim (PVC) to persist the data of an application so that it can be restored if our application crashes.
-#
+# 
 ## Steps to implement ingress:
 
 <b>1) Create minikube cluster as mentioned in pre-requisites :</b>

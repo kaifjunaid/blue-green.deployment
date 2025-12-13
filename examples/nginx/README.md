@@ -2,7 +2,7 @@
 
 1. **Explain the role of a Kubernetes Pod when deploying an Nginx web server.**
 
-   Answer: A Kubernetes Pod is the smallest deployable unit and represents a single instance of a running process. When deploying Nginx, a Pod encapsulates the Nginx container along with shared networking and storage resources.
+   Answer: A Kubernetes Pod is the smallest deployable unit and represents a single instance of a running process. When deploying Nginx, a Pod encapsulates the Nginx container along with shared networking and storage resources. 
 
 2. **What is the purpose of using a Kubernetes Service when deploying Nginx?**
 

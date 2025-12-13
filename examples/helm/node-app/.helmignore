@@ -9,7 +9,7 @@
 .bzrignore
 .hg/
 .hgignore
-.svn/
+.svn/  
 # Common backup files
 *.swp
 *.bak

@@ -9,7 +9,7 @@ spec:
   ports:
     - port: {{ .Values.service.ports.port }}
       targetPort: {{ .Values.service.ports.targetPort }}
-      protocol: TCP
+      protocol: TCP 
       name: http
       nodePort: {{ .Values.service.ports.nodePort }}
   selector:
