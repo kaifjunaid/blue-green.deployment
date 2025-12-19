@@ -17,7 +17,7 @@ spec:
       containers:
       - name: apache
         image: httpd:2.4
-        ports:   
+        ports:   /
         - containerPort: 80
 ---
 apiVersion: v1
