@@ -6,7 +6,7 @@ metadata:
   name: online-shop-blue
   namespace: blue-green-ns
 spec:
-  replicas: 4
+  replicas: 4 
   selector:
     matchLabels: 
       app: online-shop-blue

@@ -4,9 +4,9 @@ metadata:
   name: nginx-daemonset
   labels:
     tier: frontend 
-spec:
+spec: 
   template:
-    metadata:
+    metadata: 
       labels:
         tier: frontend 
       name: nginx
