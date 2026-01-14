@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Kubernetes Kickstarter
 
 ### Kubernetes In One Shot
@@ -95,3 +96,6 @@ Learn Kubernetes concepts in a 12 hour tutorial by TrainWithShubham [here](https
 3. [Redit Clone with Ingress](https://github.com/LondheShubham153/reddit-clone-k8s-ingress)
 4. [AWS EKS Best Practices](https://github.com/LondheShubham153/aws-eks-devops-best-practices)
 5. [For More Challenges, Check Out These Ideas](./examples/More_K8s_Practice_Ideas.md)
+=======
+# blue-green.deployment
+>>>>>>> a0f475e15abafb68e17d8a136c6423dc4eedac1e
