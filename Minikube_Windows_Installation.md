@@ -9,7 +9,7 @@ This guide provides step-by-step instructions for installing Minikube on windows
 - Windows os
 - Internet connection
 - Container manager : Docker
-- kubernetes cmd : kubectl
+- kubernetes cmd : kubectl 
 
 
 ## Step 1: Docker Installation
